@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>摄影选片 PhotoSelection · Mac 连拍选片与 RAW 备份工具</title>
+<meta name="description" content="摄影选片在 Mac 上自动分组相似照片。用键盘挑选喜欢的画面，一次复制勾选的 JPG 和 RAW 原片。免费，支持简体中文和英文。">
+<meta name="theme-color" content="#faf9f6">
+<link rel="canonical" href="https://yifanlu0227.github.io/photo-selection/">
+<link rel="alternate" hreflang="zh-CN" href="https://yifanlu0227.github.io/photo-selection/">
+<link rel="alternate" hreflang="en" href="https://yifanlu0227.github.io/photo-selection/en/">
+<link rel="alternate" hreflang="x-default" href="https://yifanlu0227.github.io/photo-selection/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="摄影选片 PhotoSelection · Mac 连拍选片与 RAW 备份工具">
+<meta property="og:description" content="摄影选片在 Mac 上自动分组相似照片。用键盘挑选喜欢的画面，一次复制勾选的 JPG 和 RAW 原片。免费，支持简体中文和英文。">
+<meta property="og:url" content="https://yifanlu0227.github.io/photo-selection/">
+<meta property="og:image" content="https://yifanlu0227.github.io/photo-selection/assets/app-icon.png">
+<link rel="icon" type="image/png" href="./assets/app-icon.png">
+<link rel="apple-touch-icon" href="./assets/app-icon.png">
+<link rel="preload" href="./assets/examples.jpg" as="image">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./demo.js"></script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "PhotoSelection",
+  "alternateName": "摄影选片",
+  "url": "https://yifanlu0227.github.io/photo-selection/",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "macOS 14.0+",
+  "processorRequirements": "Apple Silicon or Intel",
+  "softwareVersion": "1.0",
+  "fileSize": "1.52 MB",
+  "downloadUrl": "https://github.com/yifanlu0227/photo-selection/releases/download/v1.0/PhotoSelection-1.0-3-universal.dmg",
+  "releaseNotes": "https://github.com/yifanlu0227/photo-selection/releases/tag/v1.0",
+  "image": "https://yifanlu0227.github.io/photo-selection/assets/app-icon.png",
+  "description": "摄影选片在 Mac 上自动分组相似照片。用键盘挑选喜欢的画面，一次复制勾选的 JPG 和 RAW 原片。免费，支持简体中文和英文。",
+  "inLanguage": [
+    "en",
+    "zh-Hans"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Yifan Lu",
+    "url": "https://yifanlu0227.github.io/"
+  }
+}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="wrap"><a class="brand" href="./"><img src="./assets/app-icon.png" width="47" height="47" alt="">PhotoSelection</a>
+<nav aria-label="主导航"><a href="#demo">选片演示</a><a href="#features">功能</a><a href="#faq">常见问题</a></nav>
+<div class="actions"><a class="lang" href="./en/" lang="en"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg>English</a>
+<a class="top-download" href="https://github.com/yifanlu0227/photo-selection/releases/download/v1.0/PhotoSelection-1.0-3-universal.dmg">下载<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></a></div>
+</header>
+<main id="main">
+<div class="intro"><div class="wrap hero">
+<div class="lead">
+<div class="eyebrow"><i></i>摄影选片 &nbsp; / &nbsp; macOS</div>
+<h1>尽管连拍，<br><em>轻松选片。<svg viewBox="0 0 315 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 Q116 -5 309 7 Q315 8 310 12 Q172 7 5 19 Z"/></svg></em></h1>
+<p class="blurb">摄影选片在 Mac 上把相似照片自动分组。并排比较，勾选喜欢的画面，再把 JPG 和 RAW 一起复制到备份盘。</p>
+<div class="start"><a class="button primary" href="https://github.com/yifanlu0227/photo-selection/releases/download/v1.0/PhotoSelection-1.0-3-universal.dmg"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>免费下载 Mac 版</a><a href="#features">如何使用<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+<div class="reqs">v1.0 &nbsp; · &nbsp; macOS 14+ &nbsp; · &nbsp; Apple Silicon &amp; Intel</div>
+<div class="verified"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 20 6v6q0 6-8 10-8-4-8-10V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>已通过 Apple 公证 &nbsp; · &nbsp; 本机离线处理</div>
+</div>
+<section class="try" id="demo" aria-label="选片交互演示" tabindex="0">
+<div class="window">
+<div class="titlebar"><div class="lights" aria-hidden="true"><i></i><i></i><i></i></div><strong>摄影选片</strong>
+<button id="compare" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h6zM14 4h6a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-6z"/></svg><span>对比</span></button></div>
+<div class="body">
+<aside aria-label="示例分组"><button type="button" class="group" data-group="0" aria-pressed="true" aria-label="1 · 飞翔的海鹦"><span aria-hidden="true" class="photo row0 col0"></span><span>01</span><i></i></button><button type="button" class="group" data-group="1" aria-pressed="false" aria-label="2 · 日照金山"><span aria-hidden="true" class="photo row1 col0"></span><span>02</span><i></i></button><button type="button" class="group" data-group="2" aria-pressed="false" aria-label="3 · 金毛犬踏浪"><span aria-hidden="true" class="photo row2 col1"></span><span>03</span><i></i></button></aside>
+<div class="display">
+<div class="stage">
+<button type="button" id="pin" class="shot" hidden><span aria-hidden="true" class="photo row0 col0"></span><i class="tick"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></i></button>
+<button type="button" id="active" class="shot" aria-pressed="true" aria-label="勾选或取消照片"><span aria-hidden="true" class="photo row0 col1"></span><i class="tick"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></i></button>
+</div>
+<div class="info"><span id="filename">DSC0126</span><span id="formats">JPG + ARW</span><span id="total"></span></div>
+<div class="strip"><button type="button" id="prev" aria-label="上一张"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+<button type="button" class="frame" data-frame="0" aria-label="照片 1" aria-current="false"><span aria-hidden="true" class="photo row0 col0"></span><i class="tick"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></i></button><button type="button" class="frame" data-frame="1" aria-label="照片 2" aria-current="true"><span aria-hidden="true" class="photo row0 col1"></span><i class="tick"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></i></button><button type="button" class="frame" data-frame="2" aria-label="照片 3" aria-current="false"><span aria-hidden="true" class="photo row0 col2"></span><i class="tick"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></i></button>
+<button type="button" id="next" aria-label="下一张"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div>
+</div></div></div>
+<div class="hint"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="5" width="22" height="14" rx="3"/><path d="M5 9h.1M8.4 9h.1M12 9h.1M15.6 9h.1M19 9h.1M5 12.4h.1M8.4 12.4h.1M12 12.4h.1M15.6 12.4h.1M19 12.4h.1M8 16h8"/></svg><span><kbd>↑</kbd><kbd>↓</kbd> 换组</span><span><kbd>←</kbd><kbd>→</kbd> 切图</span><span><kbd>↵</kbd> 勾选</span></div>
+<p class="touch">轻点左侧切换分组，轻点大图勾选或取消。</p>
+<div id="status" class="sr" aria-live="polite" aria-atomic="true"></div>
+</section>
+</div></div>
+<section class="wrap features" id="features">
+<h2>从 SD 卡到备份盘</h2>
+<div class="steps"><article><div class="illustration a0" aria-hidden="true"><div class="pile"><span aria-hidden="true" class="photo row1 col1"></span><span aria-hidden="true" class="photo row1 col2"></span><span aria-hidden="true" class="photo row1 col0"></span></div></div><h3><span>01</span>插卡，按场景分组</h3><p>打开 SD 卡或照片文件夹。应用结合画面和拍摄时间分组，分组松紧随时可调。</p></article><article><div class="illustration a1" aria-hidden="true"><div class="side"><span aria-hidden="true" class="photo row2 col0"></span><span aria-hidden="true" class="photo row2 col1"></span></div></div><h3><span>02</span>放大，比较细节</h3><p>按空格看大图，按 C 并排对比。同步缩放两张图，看看哪张对焦更准、表情更自然。</p></article><article><div class="illustration a2" aria-hidden="true"><div class="pair"><span aria-hidden="true" class="photo row0 col0"></span><div><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H5v20h14V7zM14 2v6h5"/><path d="m7 18 3.8-5 2.5 3 1.5-2 2.2 4z"/></svg>DSC0126.<b>JPG</b><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H5v20h14V7zM14 2v6h5"/><path d="m7 18 3.8-5 2.5 3 1.5-2 2.2 4z"/></svg>DSC0126.<b>ARW</b><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span></div></div></div><h3><span>03</span>勾选，成对复制</h3><p>同一文件夹内的同名 JPG 和 RAW 自动配对。复制后逐个校验，遇到同名文件也不会覆盖。</p></article></div>
+<p class="credit">网页演示使用 AI 生成的示例图，可直接体验，无需上传照片。</p>
+</section>
+<section class="wrap faq" id="faq"><div><h2>常见问题</h2>
+<a href="https://github.com/yifanlu0227/photo-selection/releases/tag/v1.0">查看版本说明<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+</div><div class="questions"><details><summary>如何安装？支持哪些 Mac？<span aria-hidden="true"></span></summary><p>支持 macOS 14 或更高版本，适用于 Apple 芯片和 Intel 处理器。下载 DMG，双击打开，将摄影选片拖入「应用程序」后启动。应用已用 Developer ID 签名，并通过 Apple 公证。</p></details>
+<details><summary>照片会上传吗？会删除卡里的原片吗？<span aria-hidden="true"></span></summary><p>照片分析在你的 Mac 上完成。应用只读取源照片，不会自动删除或移动原片。点击「复制已选」并选择目标文件夹后才会开始复制。</p></details>
+<details><summary>只拍 RAW 也能用吗？<span aria-hidden="true"></span></summary><p>可以。应用识别 28 种 RAW 扩展名，包括索尼 ARW、佳能 CR2 和 CR3、富士 RAF、尼康 NEF、松下 RW2 和 DNG。预览取决于相机型号、内嵌预览和 macOS 解码支持。没有可用预览的文件会单列，仍能手动选择和复制。</p></details>
+<details><summary>一个分组能选几张？<span aria-hidden="true"></span></summary><p>可以只留一张，也可以勾选多张或跳过整组。随时在「严格」「均衡」「宽松」之间调整分组，已有勾选会保留。</p></details>
+<details><summary>下次插卡能接着选吗？<span aria-hidden="true"></span></summary><p>分组、勾选和浏览位置会自动保存在这台 Mac 上。再次打开同一张卡上的同一目录即可继续。按 ⌘S 可另存进度文件，再用 ⌘I 导入。</p></details>
+<details><summary>怎么切换界面语言？<span aria-hidden="true"></span></summary><p>首次打开会显示英文介绍，点右上角「简体中文」即可切换。之后可点工具栏的地球图标切换语言，或从「帮助 → 使用说明」重新查看介绍。</p></details>
+</div></section>
+<section class="closing"><div class="wrap"><img src="./assets/app-icon.png" alt="" width="84" height="84">
+<h2>摄影选片</h2>
+<a class="button primary" href="https://github.com/yifanlu0227/photo-selection/releases/download/v1.0/PhotoSelection-1.0-3-universal.dmg"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>免费下载 Mac 版</a>
+<div class="reqs">v1.0 &nbsp; · &nbsp; 1.52 MB &nbsp; · &nbsp; <a href="https://github.com/yifanlu0227/photo-selection/releases/download/v1.0/SHA256SUMS">SHA-256</a></div>
+</div></section></main>
+<footer class="wrap"><span>© 2026 <a href="https://yifanlu0227.github.io/">Yifan Lu</a></span>
+<div><a href="https://github.com/yifanlu0227/photo-selection">GitHub</a><a href="https://github.com/yifanlu0227/photo-selection/issues">反馈问题</a><a href="./en/">English</a></div></footer>
+</body>
+</html>
